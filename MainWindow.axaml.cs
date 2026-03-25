@@ -5,10 +5,46 @@ namespace HomeAutomationRemote;
 
 public partial class MainWindow : Window
 {
-    RemoteControl remote = new RemoteControl();
+    RemoteControl remote = new RemoteControl(7);
 
     public MainWindow()
     {
+        LivingRoomLight livingRoom = new LivingRoomLight();
+        KitchenLight kitchen = new KitchenLight();
+        BedroomLight bedroom = new BedroomLight();
+        GarageDoor garage = new GarageDoor();
+        CeilingFan fan = new CeilingFan();
+        Heater heater = new Heater();
+        Sprinkler sprinkler = new Sprinkler();
+
+        LivingRoomLightOnCommand lrOn = new LivingRoomLightOnCommand(livingRoom);
+        LivingRoomLightOffCommand lrOff = new LivingRoomLightOffCommand(livingRoom);
+        remote.putDevice(0, lrOn, lrOff);
+
+        KitchenLightOnCommand kitchenOn = new KitchenLightOnCommand(kitchen);
+        KitchenLightOffCommand kitchenOff = new KitchenLightOffCommand(kitchen);
+        remote.putDevice(1, kitchenOn, kitchenOff);
+
+        BedroomLightOnCommand bedroomOn = new BedroomLightOnCommand(bedroom);
+        BedroomLightOffCommand bedroomOff = new BedroomLightOffCommand(bedroom);
+        remote.putDevice(2, bedroomOn, bedroomOff);
+
+        GarageDoorOnCommand garageOn = new GarageDoorOnCommand(garage);
+        GarageDoorOffCommand garageOff = new GarageDoorOffCommand(garage);
+        remote.putDevice(3, garageOn, garageOff);
+
+        CeilingFanOnCommand ceilingOn = new CeilingFanOnCommand(fan);
+        CeilingFanOffCommand ceilingOff = new CeilingFanOffCommand(fan);
+        remote.putDevice(4, ceilingOn, ceilingOff);
+
+        HeaterOnCommand heaterOn = new HeaterOnCommand(heater);
+        HeaterOffCommand heaterOff = new HeaterOffCommand(heater);
+        remote.putDevice(5, heaterOn, heaterOff);
+
+        SprinklerOnCommand sprinklerOn = new SprinklerOnCommand(sprinkler);
+        SprinklerOffCommand sprinklerOff = new SprinklerOffCommand(sprinkler);
+        remote.putDevice(6, sprinklerOn, sprinklerOff);
+
         InitializeComponent();
 
         On0.Click += (_,__) => remote.PressOn(0);
