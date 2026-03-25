@@ -1,0 +1,53 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HomeAutomationRemote.MainWindow"
+        Width="450"
+        Height="450"
+        Title="Home Automation Remote">
+
+  <StackPanel Margin="10" Spacing="8">
+
+    <TextBlock Text="Home Automation Remote"
+               FontSize="18"
+               HorizontalAlignment="Center"/>
+
+    <Grid ColumnDefinitions="*,*,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+
+      <TextBlock Grid.Row="0" Grid.Column="0" Text="Living Room Light"/>
+      <Button Grid.Row="0" Grid.Column="1" Name="On0" Content="ON"/>
+      <Button Grid.Row="0" Grid.Column="2" Name="Off0" Content="OFF"/>
+
+      <TextBlock Grid.Row="1" Grid.Column="0" Text="Kitchen Light"/>
+      <Button Grid.Row="1" Grid.Column="1" Name="On1" Content="ON"/>
+      <Button Grid.Row="1" Grid.Column="2" Name="Off1" Content="OFF"/>
+
+      <TextBlock Grid.Row="2" Grid.Column="0" Text="Bedroom Light"/>
+      <Button Grid.Row="2" Grid.Column="1" Name="On2" Content="ON"/>
+      <Button Grid.Row="2" Grid.Column="2" Name="Off2" Content="OFF"/>
+
+      <TextBlock Grid.Row="3" Grid.Column="0" Text="Garage Door"/>
+      <Button Grid.Row="3" Grid.Column="1" Name="On3" Content="ON"/>
+      <Button Grid.Row="3" Grid.Column="2" Name="Off3" Content="OFF"/>
+
+      <TextBlock Grid.Row="4" Grid.Column="0" Text="Ceiling Fan"/>
+      <Button Grid.Row="4" Grid.Column="1" Name="On4" Content="ON"/>
+      <Button Grid.Row="4" Grid.Column="2" Name="Off4" Content="OFF"/>
+
+      <TextBlock Grid.Row="5" Grid.Column="0" Text="Heater"/>
+      <Button Grid.Row="5" Grid.Column="1" Name="On5" Content="ON"/>
+      <Button Grid.Row="5" Grid.Column="2" Name="Off5" Content="OFF"/>
+
+      <TextBlock Grid.Row="6" Grid.Column="0" Text="Sprinkler"/>
+      <Button Grid.Row="6" Grid.Column="1" Name="On6" Content="ON"/>
+      <Button Grid.Row="6" Grid.Column="2" Name="Off6" Content="OFF"/>
+
+    </Grid>
+
+    <Button Name="UndoButton"
+            Content="UNDO"
+            HorizontalAlignment="Center"
+            Width="120"/>
+
+  </StackPanel>
+
+</Window>
